@@ -1,0 +1,23 @@
+{
+  "brand": "BYG",
+  "version": "1.1.0",
+  "passed": 12,
+  "checks": [
+    "Actual native scene.tscn bytes survive ZIP import / BYG export / import unchanged",
+    "Actual native scene.scn bytes survive ZIP import / BYG export / import unchanged",
+    "Actual native material.tres bytes survive ZIP import / BYG export / import unchanged",
+    "Actual native material.res bytes survive ZIP import / BYG export / import unchanged",
+    "Actual native logic.gd bytes survive ZIP import / BYG export / import unchanged",
+    "Actual native surface.gdshader bytes survive ZIP import / BYG export / import unchanged",
+    "Real native ResourceLoader reloads scene.tscn",
+    "Real native ResourceLoader reloads scene.scn",
+    "Real native ResourceLoader reloads material.tres",
+    "Real native ResourceLoader reloads material.res",
+    "Real native ResourceLoader reloads logic.gd",
+    "Real native ResourceLoader reloads surface.gdshader"
+  ],
+  "actual_native_generation_binary_and_text": true,
+  "actual_zip_byg_roundtrip": true,
+  "compatible_pinned_linux_loader": true,
+  "physical_android_tested": false
+}

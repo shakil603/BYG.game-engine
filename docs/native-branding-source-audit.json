@@ -1,0 +1,195 @@
+{
+  "brand": "BYG",
+  "version": "1.1.0",
+  "source_ui_rules": [
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "TTRC(\"Editor Settings...\")",
+      "new_ui_text": "TTRC(\"BYG Editor Settings...\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "TTRC(\"Project Settings...\")",
+      "new_ui_text": "TTRC(\"BYG Project Settings...\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "TTRC(\"Open Editor Settings Folder\")",
+      "new_ui_text": "TTRC(\"Open BYG Settings Folder\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "About Godot...",
+      "new_ui_text": "About BYG...",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "About Godot",
+      "new_ui_text": "About BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "Support Godot Development",
+      "new_ui_text": "Support Upstream Development",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "Files have been modified outside Godot",
+      "new_ui_text": "Files have been modified outside BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/editor_node.cpp",
+      "old_ui_text": "this version of Godot, so it can't be opened",
+      "new_ui_text": "this BYG build, so it can't be opened",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_manager.cpp",
+      "old_ui_text": "About Godot",
+      "new_ui_text": "About BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_manager.cpp",
+      "old_ui_text": "It looks like Godot crashed",
+      "new_ui_text": "It looks like BYG crashed",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_manager.cpp",
+      "old_ui_text": "this version of\\nGodot uses",
+      "new_ui_text": "this BYG build\\nuses",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_manager.cpp",
+      "old_ui_text": "this build of Godot does not have",
+      "new_ui_text": "this BYG build does not have",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_manager.cpp",
+      "old_ui_text": "not supported by this build of Godot",
+      "new_ui_text": "not supported by this BYG build",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/project_manager/project_dialog.cpp",
+      "old_ui_text": "create a Godot project in a non-empty folder",
+      "new_ui_text": "create a BYG project in a non-empty folder",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/script/script_editor_plugin.cpp",
+      "old_ui_text": "Files have been modified outside Godot",
+      "new_ui_text": "Files have been modified outside BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/script/script_editor_plugin.cpp",
+      "old_ui_text": "%s - Godot Engine",
+      "new_ui_text": "%s - BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/run/game_view_plugin.cpp",
+      "old_ui_text": "%s - Godot Engine",
+      "new_ui_text": "%s - BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/docks/editor_dock_manager.cpp",
+      "old_ui_text": "%s - Godot Engine",
+      "new_ui_text": "%s - BYG",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/run/editor_run_bar.cpp",
+      "old_ui_text": "Godot opened the project in Recovery Mode",
+      "new_ui_text": "BYG opened the project in Recovery Mode",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/settings/editor_settings_dialog.cpp",
+      "old_ui_text": "TTRC(\"Editor Settings\")",
+      "new_ui_text": "TTRC(\"BYG Editor Settings\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/settings/project_settings_editor.cpp",
+      "old_ui_text": "TTRC(\"Project Settings (project.godot)\")",
+      "new_ui_text": "TTRC(\"BYG Project Settings (project.godot)\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/settings/editor_feature_profile.cpp",
+      "old_ui_text": "Godot Feature Profile",
+      "new_ui_text": "BYG Feature Profile",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/gui/editor_about.cpp",
+      "old_ui_text": "Thanks from the Godot community!",
+      "new_ui_text": "About BYG & Open-Source Credits",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/gui/editor_about.cpp",
+      "old_ui_text": "TTRC(\"Authors\")",
+      "new_ui_text": "TTRC(\"Upstream Contributors\")",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    },
+    {
+      "file": "editor/gui/credits_roll.cpp",
+      "old_ui_text": "Thank you for choosing Godot Engine!",
+      "new_ui_text": "Thank you for choosing BYG!",
+      "replaced_this_pass": 0,
+      "present_after_patch": true
+    }
+  ],
+  "rule_count": 25,
+  "about_logo_master_sha256": "5ed795c3ed544ff56de58b666733c679e2c7e292c6032b51f751b1a4db037fa8",
+  "about_uses_complete_master": true,
+  "about_owner": "SHAKIL - OWNER & DEVELOPER",
+  "native_android_workspace_default": "Internal storage/BYG/Projects",
+  "kept_truthful_technical_identifiers": [
+    "project.godot",
+    "Godot-compatible version/format warnings",
+    "Godot Physics",
+    "official Godot documentation/API names",
+    "required engine/third-party copyrights"
+  ],
+  "native_compilation_required": true,
+  "physical_native_ui_tested": false
+}

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+	<style name="GodotEditorTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+	<item name="android:windowBackground">@drawable/byg_loading_background</item></style>
+
+	<style name="GodotGameTheme" parent="GodotEditorTheme">
+		<item name="android:windowIsTranslucent">true</item>
+	<item name="android:windowBackground">@android:color/transparent</item></style>
+
+	<style name="GodotEditorSplashScreenTheme" parent="Theme.SplashScreen.IconBackground">
+		
+		<item name="postSplashScreenTheme">@style/GodotEditorTheme</item>
+	<item name="android:windowBackground">@drawable/byg_loading_background</item><item name="android:windowSplashScreenBrandingImage">@drawable/byg_loading_owner_branding</item></style>
+
+	<style name="GodotEmbeddedGameTheme" parent="@android:style/Theme.DeviceDefault.Panel">
+	</style>
+</resources>

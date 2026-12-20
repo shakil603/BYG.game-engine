@@ -1,0 +1,11 @@
+[gd_resource type="Theme" format=3]
+
+[resource]
+Editor/colors/axis_x_color = Color(0.96, 0.96, 0.96, 1)
+Editor/colors/axis_y_color = Color(0.7, 0.7, 0.7, 1)
+Editor/colors/axis_z_color = Color(0.45, 0.45, 0.45, 1)
+Editor/colors/axis_w_color = Color(0.82, 0.82, 0.82, 1)
+Editor/colors/axis_view_plane_color = Color(0.85, 0.85, 0.85, 1)
+Editor/colors/success_color = Color(0.85, 0.85, 0.85, 1)
+Editor/colors/warning_color = Color(0.78, 0.78, 0.78, 1)
+Editor/colors/error_color = Color(1, 1, 1, 1)

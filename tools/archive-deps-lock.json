@@ -1,0 +1,52 @@
+[
+  {
+    "name": "commons-compress",
+    "version": "1.28.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "repository_checksum": {
+      "sha1": "e482f2c7a88dac3c497e96aa420b6a769f59c8d7"
+    },
+    "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+    "licence": "Apache-2.0"
+  },
+  {
+    "name": "commons-io",
+    "version": "2.20.0",
+    "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "repository_checksum": {
+      "sha1": "36f3474daec2849c149e877614e7f979b2082cd2"
+    },
+    "sha256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72",
+    "licence": "Apache-2.0"
+  },
+  {
+    "name": "commons-codec",
+    "version": "1.19.0",
+    "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "repository_checksum": {
+      "sha1": "8c0dbe3ae883fceda9b50a6c76e745e548073388"
+    },
+    "sha256": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f",
+    "licence": "Apache-2.0"
+  },
+  {
+    "name": "commons-lang3",
+    "version": "3.18.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+    "repository_checksum": {
+      "sha1": "fb14946f0e39748a6571de0635acbe44e7885491"
+    },
+    "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+    "licence": "Apache-2.0"
+  },
+  {
+    "name": "xz",
+    "version": "1.10",
+    "url": "https://repo.maven.apache.org/maven2/org/tukaani/xz/1.10/xz-1.10.jar",
+    "repository_checksum": {
+      "sha512": "af234bb2a5d42b355ea020c5b687268f0336e393eae69a05251677151d1e85b1e34999d5a6be6451e0b047e3cf13341dc227a5483553766252b0ea66025a44f9"
+    },
+    "sha256": "95c63c1a55b22dd6453890a419cc1a640f790bbf7d8ae82db1e30aefefb08888",
+    "licence": "0BSD/public-domain"
+  }
+]

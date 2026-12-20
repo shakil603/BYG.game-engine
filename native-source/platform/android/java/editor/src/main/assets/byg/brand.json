@@ -1,0 +1,14 @@
+{
+  "brand": "BYG",
+  "logo_master": "12-BYG-Slipstream.svg",
+  "logo_master_sha256": "5ed795c3ed544ff56de58b666733c679e2c7e292c6032b51f751b1a4db037fa8",
+  "logo_composition": "complete original SVG, no crop/retype/recolour/path extraction",
+  "logo_display": "lossless whole-logo platform renders on separate white backing",
+  "owner_name": "SHAKIL",
+  "owner_role": "OWNER & DEVELOPER",
+  "language": "en",
+  "loading_text": "LOADING EDITOR…",
+  "setup_text": "PREPARING EDITOR…",
+  "scope": "BYG distribution and custom Android workspace; Godot and third-party copyright remains with their contributors",
+  "loading": "native editor lifecycle + rendered-frame callbacks, no fake percent or artificial minimum delay"
+}

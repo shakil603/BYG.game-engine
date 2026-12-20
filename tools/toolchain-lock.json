@@ -1,0 +1,26 @@
+[
+  {
+    "package": "ndk;29.0.14206865",
+    "url": "https://dl.google.com/android/repository/android-ndk-r29-linux.zip",
+    "sha256": "4abbbcdc842f3d4879206e9695d52709603e52dd68d3c1fff04b3b5e7a308ecf",
+    "repository_checksum": {
+      "sha1": "87e2bb7e9be5d6a1c6cdf5ec40dd4e0c6d07c30b"
+    }
+  },
+  {
+    "package": "platforms;android-36",
+    "url": "https://dl.google.com/android/repository/platform-36_r02.zip",
+    "sha256": "37607369a28c5b640b3a7998868d45898ebcb777565a0e85f9acf36f29631d2e",
+    "repository_checksum": {
+      "sha1": "2c1a80dd4d9f7d0e6dd336ec603d9b5c55a6f576"
+    }
+  },
+  {
+    "package": "build-tools;36.1.0",
+    "url": "https://dl.google.com/android/repository/build-tools_r36.1_linux.zip",
+    "sha256": "a7b5889e4a79fcf3b0976bef40d401f4240fb1eed891d9d91169da1111e11d78",
+    "repository_checksum": {
+      "sha1": "936a0d6bd5ae3e2118a7567dddbc95ff67ed46e9"
+    }
+  }
+]

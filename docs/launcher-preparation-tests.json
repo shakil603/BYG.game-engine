@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "tests_passed": 10,
+  "real_repeat_preparation_regression": true,
+  "actual_binary_apk_checked_separately": true,
+  "physical_phone_tested": false
+}

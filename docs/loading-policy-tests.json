@@ -1,0 +1,29 @@
+{
+  "version": "1.1.0",
+  "passed": 20,
+  "checks": [
+    "Owner name is exactly SHAKIL",
+    "Owner/developer credit is exactly English user copy",
+    "Both loading status messages are English",
+    "Null host cannot receive editor loading UI",
+    "No overlay/completion in non-editor host: com.shakil.byg.editor.BygHomeActivity",
+    "No overlay/completion in non-editor host: org.godotengine.editor.GodotGame",
+    "No overlay/completion in non-editor host: org.godotengine.editor.GodotEmbeddedGame",
+    "No overlay/completion in non-editor host: org.godotengine.editor.GodotXRGame",
+    "No overlay/completion in non-editor host: org.godotengine.editor.GodotEditorFake",
+    "Real pinned editor host shows loading UI",
+    "Frames before actual main-loop startup never dismiss loading UI",
+    "Main-loop callback alone is not a rendered frame",
+    "First rendered frame keeps loading UI until a second actual frame",
+    "Second rendered frame completes immediately without timer or percentage",
+    "Completion is emitted once only",
+    "Duplicate startup callback cannot reactivate a completed overlay",
+    "Destroy before startup prevents stale UI callbacks",
+    "Destroy between frames prevents deferred fade",
+    "Early main-loop callback is safely retained until editor host binds",
+    "Concurrent renderer callbacks deliver exactly one completion"
+  ],
+  "real_jvm_execution": true,
+  "android_ui_or_gpu_executed": false,
+  "scope": "Synchronized host/renderer lifecycle policy only, plus exact branding constants. Static assets and actual upstream plugin ABI are checked separately in APK verification."
+}

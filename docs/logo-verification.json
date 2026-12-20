@@ -1,0 +1,32 @@
+{
+  "brand": "BYG",
+  "version": "1.1.0",
+  "passed": 21,
+  "checks": [
+    "Original complete SVG SHA-256 is unchanged",
+    "Default source alias is byte-identical to the original file",
+    "Full source composition, aspect ratio and original ink are retained",
+    "Whole viewBox is rendered without trimming",
+    "Display PNG encoding is lossless",
+    "Compiled SVG data contains the complete original/render",
+    "Compiled PNG data contains the complete original/render",
+    "Whole visible logo fits circular platform mask at 48",
+    "Whole visible logo fits circular platform mask at 72",
+    "Whole visible logo fits circular platform mask at 96",
+    "Whole visible logo fits circular platform mask at 128",
+    "Whole visible logo fits circular platform mask at 144",
+    "Whole visible logo fits circular platform mask at 192",
+    "Whole visible logo fits circular platform mask at 432",
+    "Source native Godot.svg uses a 256px whole-logo render at 16px logical size, without binary patching",
+    "Source native GodotMonochrome.svg uses a 256px whole-logo render at 16px logical size, without binary patching",
+    "Native About Logo.svg uses the complete lossless master, not the upstream wordmark",
+    "Actual native loader renders master",
+    "Actual native loader renders toolbar",
+    "Actual native loader renders about",
+    "Native SVG loader reports no errors"
+  ],
+  "master_sha256": "5ed795c3ed544ff56de58b666733c679e2c7e292c6032b51f751b1a4db037fa8",
+  "source_svg_unchanged": true,
+  "native_assets_from_source_not_binary_patch": true,
+  "physical_phone_tested": false
+}

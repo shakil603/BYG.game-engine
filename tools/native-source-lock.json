@@ -1,0 +1,7 @@
+{
+  "brand": "BYG",
+  "version": "1.1.0",
+  "sha256": "46fd674ab27621e2998d4db6524a1ea8bf48804b5f158a1922bb3a2f77b6acaa",
+  "native_files": 14099,
+  "source": "complete prepared/branded native source, no existing APK or keystore input"
+}

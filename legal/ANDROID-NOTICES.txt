@@ -1,0 +1,14 @@
+Android wrapper open-source acknowledgments
+
+Godot Android editor wrapper: MIT, Godot Engine contributors. See LICENSE.txt and AUTHORS.md.
+AndroidX libraries (Android Open Source Project): Apache License 2.0.
+Bouncy Castle cryptography provider (Legion of the Bouncy Castle Inc.): MIT; see LICENSE-BOUNCYCASTLE.txt.
+Kotlin standard library and kotlinx.coroutines (JetBrains and contributors): Apache License 2.0.
+LLVM libc++ runtime: Apache License 2.0 with LLVM exceptions and legacy terms; see LLVM-libcxx-LICENSE.txt.
+Godot native C++ dependencies and bundled fonts: see COPYRIGHT.txt for complete project-specific notices and licenses.
+
+OpenXR vendor Android helper classes (Godot XR contributors): MIT, see LICENSE-OPENXR-VENDORS.txt; their native plugin/assets are excluded.
+
+The optional OpenXR vendor integration and XR activities are not part of this 2D/3D phone distribution. No Google Play Services, advertising SDK, or analytics client is added by NOIR. Android/AndroidX and Kotlin are open-source platform/support components, not branding splash screens.
+
+The APK is a modified distribution of Godot, not an independently authored replacement of its C++ core. Original copyright/license acknowledgments remain available in the app and source.

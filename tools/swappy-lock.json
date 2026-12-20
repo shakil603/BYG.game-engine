@@ -1,0 +1,7 @@
+{
+  "name": "Swappy frame pacing",
+  "url": "https://github.com/godotengine/godot-swappy/releases/download/from-source-2025-01-31/godot-swappy.zip",
+  "sha256": "2dd05484de29a3040106658d6f95915778fd71abc3261130eada6090ed1c153d",
+  "licence": "Apache-2.0",
+  "kind": "official verified OSS static dependency; not an existing editor APK"
+}

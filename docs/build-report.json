@@ -1,0 +1,79 @@
+{
+  "brand": "BYG",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "application_id": "com.shakil.byg.editor",
+  "certificate_sha256": "102968aa172f188c75be5b1531897d6b719a1f8dcc17d5e9f4597872246a3ba6",
+  "independent_application": true,
+  "previous_app_data_or_keys_imported": false,
+  "native_cpp_compiled_from_source": true,
+  "android_java_kotlin_compiled_from_source": true,
+  "existing_apk_or_binary_patch_input": false,
+  "apk_identity_or_bytecode_binary_patched": false,
+  "native_cpp_recompiled_this_build": true,
+  "native_reuse": null,
+  "native_build_command": [
+    "/home/user/.cache/byg-build/venv/bin/scons",
+    "-j2",
+    "platform=android",
+    "target=editor",
+    "arch=arm64",
+    "production=yes",
+    "store_release=yes",
+    "optimize=size",
+    "lto=none",
+    "debug_symbols=no",
+    "generate_android_binaries=no"
+  ],
+  "source_tar_sha256": "a18ce0ccec3ecc40b0dd6c4f5132ca934e9fb7c2979717940ff32aee1eb35481",
+  "source_commit": "ed1daf0bf001b61586d9930840f2f1394092c079",
+  "source_native_sha256": "fd83034b30464b384d25439d799e46037fe51a05f43f3f2aa7a2c2c8444c321e",
+  "compiled_object_files": 2754,
+  "swappy": "official checksum-pinned OSS static dependency; unchanged BYG source-build provenance",
+  "native_features": "full editor, English editor UI, 2D/3D, Vulkan and GLES3, Unicode project data, no bundled demo project",
+  "abi": [
+    "arm64-v8a"
+  ],
+  "min_sdk": 24,
+  "target_sdk": 36,
+  "logo": {
+    "file": "12-BYG-Slipstream.svg",
+    "sha256": "5ed795c3ed544ff56de58b666733c679e2c7e292c6032b51f751b1a4db037fa8",
+    "complete_original_unchanged": true
+  },
+  "project_workspace": "Internal storage/BYG/Projects, explicit storage permission; custom filesystem folder optional",
+  "archive_capabilities": {
+    "zip_byg": "import/extract/export; official project.godot retained",
+    "extended": "7z/TAR/TAR.GZ/TGZ/GZIP extraction on Android 8+; export as ZIP",
+    "not_supported": [
+      "encrypted archives",
+      "RAR",
+      "PCK source recovery"
+    ]
+  },
+  "apk": {
+    "filename": "BYG-1.1.0-arm64.apk",
+    "bytes": 47166824,
+    "sha256": "c2ab3d73ec8e1b7a8fcd5b00725e2268e38483b6dc4e490179145a1dfbde066c"
+  },
+  "android_lint_vital_run": false,
+  "lint_note": "Lint analysis omitted on constrained build host; actual compilation, widget tests and signed-APK verification remain separate",
+  "custom_generation_api": {
+    "protocol": "user-configured HTTP JSON POST/result mapping or binary output; same-origin async GET jobs",
+    "formats": [
+      "png",
+      "jpeg",
+      "webp",
+      "glb",
+      "gltf",
+      "gltf_zip"
+    ],
+    "prompt_cost_consent_each_request": true,
+    "separate_reviewed_no_overwrite_project_import": true,
+    "device_keystore_bound_credentials": true,
+    "automatic_agent_spending": false,
+    "universal_arbitrary_api_compatibility_claimed": false,
+    "live_generation_inference_tested": false
+  },
+  "physical_phone_or_gpu_tested": false
+}

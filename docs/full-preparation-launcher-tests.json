@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "full_preparation_passes": 4,
+  "manifest_hashes": [
+    "bb1ddf5dcf42b50417ed96fcce3800b8bbbf29c2e01fb4d751fed9a41ee16aac",
+    "bb1ddf5dcf42b50417ed96fcce3800b8bbbf29c2e01fb4d751fed9a41ee16aac",
+    "bb1ddf5dcf42b50417ed96fcce3800b8bbbf29c2e01fb4d751fed9a41ee16aac",
+    "bb1ddf5dcf42b50417ed96fcce3800b8bbbf29c2e01fb4d751fed9a41ee16aac"
+  ],
+  "idempotent": true,
+  "actual_home_exported_enabled_main_launcher": true,
+  "owned_java_sources_copied_byte_identically": 71,
+  "project_trash_and_use_state_sources_included": true,
+  "physical_phone_tested": false
+}

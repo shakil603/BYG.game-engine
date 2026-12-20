@@ -1,0 +1,26 @@
+BYG 1.0.0 whole-logo rendering
+
+The immutable master is the user's selected original 12-BYG-Slipstream.svg.
+Its complete lettering, underline and BUILD YOUR GAME line remain together.
+The original SVG SHA-256 is:
+5ed795c3ed544ff56de58b666733c679e2c7e292c6032b51f751b1a4db037fa8
+
+Build-only rendering dependencies:
+- CairoSVG 2.9.1: LGPL-3.0-or-later. https://cairosvg.org/
+  Source and licence: https://github.com/Kozea/CairoSVG
+- Pillow 12.3.0: open-source Pillow/HPND licence. https://python-pillow.org/
+  Source and licence: https://github.com/python-pillow/Pillow
+- System Cairo/cairocffi and their open-source dependencies are installed on the
+  build host as documented; their library code is not bundled in the Android APK.
+
+Only original SVG data and rendered image pixels are distributed as logo assets.
+No CairoSVG/Pillow Python code or native rendering library is incorporated into
+runtime DEX or linked into the Android app by this patch. Android BitmapFactory,
+Base64 and Canvas are ordinary platform APIs, not an added proprietary SDK.
+Rendering does not involve a replacement font, generated lettering, a symbol-only
+crop, recolour or edited SVG. A neutral white backing is a separate display
+context for the unchanged black-on-transparent source. PNG/WebP encoding is
+lossless; no indexed-colour approximation is used.
+
+Existing Godot/Android/font/other third-party notices remain separately included.
+No worldwide name/trademark clearance or exclusive trademark right is asserted.

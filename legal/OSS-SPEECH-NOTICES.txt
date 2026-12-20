@@ -1,0 +1,30 @@
+BYG speech interoperability notices
+
+BYG's original OssTts Java client is MIT-licensed. Its explicitly selected-engine
+Binder wire compatibility was checked against Android Open Source Project's
+ITextToSpeechService.aidl and ITextToSpeechCallback.aidl (Android 7, Android 14,
+and current AOSP). Those interfaces are Copyright (C) 2009 The Android Open
+Source Project, licensed under the Apache License, Version 2.0. The complete
+Apache-2.0 licence is included alongside this notice. No hidden Java API or
+Android TextToSpeech constructor/default-engine fallback is used. This is not
+an Android-vendor guarantee of future wire compatibility; incompatible services
+fail closed. Sources:
+https://android.googlesource.com/platform/frameworks/base/+/master/core/java/android/speech/tts/
+
+Optional, separately installed/operated engines (NOT included in this APK):
+- eSpeak NG: GPL-3.0-or-later, https://github.com/espeak-ng/espeak-ng
+- RHVoice: GPL-2.0-or-later, https://github.com/RHVoice/RHVoice
+- SherpaTTS Android app: GPL-3.0-only, https://github.com/woheller69/ttsengine
+- Kokoro-FastAPI compatible own-server option: Apache-2.0,
+  https://github.com/remsky/Kokoro-FastAPI
+Voice data/model weights have separate licences; use only appropriately free
+and open voice packs. These third-party products are not owned by BYG/SHAKIL.
+The optional MIT Python eSpeak NG server invokes the external GPL engine via
+its CLI and excludes MBROLA entries; it does not bundle an engine or weights.
+No hosted service's software, licences, languages or privacy can be remotely
+certified by BYG. The operator must deploy, configure and secure their server.
+
+The build-only libdeflate compressor is MIT-licensed:
+https://github.com/ebiggers/libdeflate
+It changes ZIP compression, not decompressed native executable bytes, and is
+not an Android runtime dependency.

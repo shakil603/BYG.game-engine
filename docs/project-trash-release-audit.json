@@ -1,0 +1,14 @@
+{
+  "version": "1.0.3",
+  "frozen_production_java_sources": 63,
+  "active_and_prepared_java_sources_byte_identical": true,
+  "final_latest_journal_recovery_code_in_dex": true,
+  "unique_recovery_messages_checked": [
+    "Private Trash record is a symbolic link; update blocked.",
+    "Private Trash entry identity collision; existing record was not overwritten.",
+    "Cannot preserve the damaged current record. The valid previous journal and project files were kept."
+  ],
+  "filesystem_tests_passed": 50,
+  "android_widgets_passed": 150,
+  "phone_tested": false
+}
